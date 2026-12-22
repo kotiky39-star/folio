@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050505">
+<meta name="color-scheme" content="dark light">
+<title>Свеча — классика офлайн</title>
+<style>
+  html{background:#050505;color:#f4f4f4}
+  @media (prefers-color-scheme: light){html{background:#f4f4f4;color:#0a0a0a}}
+</style>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app" aria-busy="true">
+  <div class="boot-loading" role="status">
+    <div class="boot-flame" aria-hidden="true">✦</div>
+    <div>Свеча зажигается…</div>
+  </div>
+</div>
+<nav id="tabbar" aria-label="Основная навигация"></nav>
+<div id="sheet-root"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>
+  <p style="padding:24px;font-family:Georgia,serif;font-size:18px;line-height:1.6">
+    «Свече» нужен включённый JavaScript: без него книги не откроются.
+  </p>
+</noscript>
+<script src="app.js"></script>
+</body>
+</html>
